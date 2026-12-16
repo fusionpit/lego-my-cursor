@@ -3,7 +3,7 @@
 > [!CAUTION]
 > I can NOT guarantee that this will be compatible with any anti-cheat engine. Everything was designed to stay out of anything anti-cheat would usually care about: It's user-mode and not kernel-mode; we use a self-signed package rather than disabling signature enforcement or enabling test signing; the driver does not touch any process, ever; and we do not generate any input. 
 > 
-> I have tested the driver in both Fortnite (NOT BANNED as of 20261031) and Valorant (NOT BANNED as of 20261031). 
+> I have tested the driver in both Fortnite (NOT BANNED as of 20261216) and Valorant (NOT BANNED as of 20261216). 
 
 NOTE: AI was used for just about everything BUT this readme file.
 
